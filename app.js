@@ -15,6 +15,9 @@ app.get('/', (req, res) => {
 app.get('/signup', (req, res) => {
     res.send('Welcome to Signup!');
 });
+app.get('/signin', (req, res) => {
+    res.send('Welcome to signin!');
+});
 
 // Test API Route
 app.get('/api', (req, res) => {
